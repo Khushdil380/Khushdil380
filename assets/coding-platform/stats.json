@@ -7,7 +7,7 @@
     "medium": 1,
     "hard": 0,
     "ranking": 5000001,
-    "updated": "2026-12-31T07:57:45.753674Z"
+    "updated": "2027-01-01T08:20:31.749497Z"
   },
   "gfg": {
     "platform": "GeeksForGeeks",
@@ -17,7 +17,7 @@
     "medium": 0,
     "hard": 0,
     "ranking": null,
-    "updated": "2026-12-31T07:57:46.113646Z"
+    "updated": "2027-01-01T08:20:32.882480Z"
   },
   "codeforces": {
     "platform": "Codeforces",
@@ -28,6 +28,6 @@
     "maxRank": null,
     "totalSubmissions": null,
     "error": "list index out of range",
-    "updated": "2026-12-31T07:57:46.712846Z"
+    "updated": "2027-01-01T08:20:33.289014Z"
   }
 }
